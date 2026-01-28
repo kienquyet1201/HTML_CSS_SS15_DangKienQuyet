@@ -1,0 +1,214 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.taskbar {
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    align-items: center;
+    height: 82px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.logo-rekkei img {
+    height: 40px;
+}
+
+.log-in {
+    color: #6366F1;
+    border: 2px solid #6366F1;
+    background-color: white;
+    border-radius: 8px;
+    padding: 10px 20px 10px 20px;
+    font-weight: bold;
+}
+
+.register {
+    background-color: #6366F1;
+    border: 2px solid #6366F1;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 20px 10px 20px;
+    font-weight: bold;
+}
+
+.left {
+    display: flex;
+    justify-content: space-between;
+    width: 60%;
+    align-items: center;
+}
+
+.mini-taskbar {
+    display: flex;
+    justify-content: left;
+    width: 70%;
+    height: 59px;
+    align-items: center;
+}
+
+.all-page {
+    width: 100%;
+    background: #F9FAFB;
+    border-bottom: 1px solid #E5E7EB;
+    display: flex;
+    justify-content: center;
+}
+
+.intro {
+    height: 1190px;
+    background-color: #1F2937;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    line-height: 50px;
+    position: relative;
+}
+
+.intro-content {
+    width: 70%;
+    margin-top: 48px;
+    color: white;
+
+}
+
+.mini {
+    border-radius: 6px;
+    width: 83px;
+    height: 34px;
+    background-color: #FFFFFF26;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.feedback {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    border-bottom: 1px solid #FFFFFF33;
+    padding-bottom: 15px;
+}
+
+.feedback-mini {
+    display: flex;
+    justify-content: space-between;
+    width: 65%;
+}
+
+.intro-left {
+    width: 61%;
+}
+
+.bottom {
+    margin-top: 25px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.bottom img {
+    border-radius: 50%;
+    height: 45px;
+}
+
+.teacher {
+    color: #FFFFFFB2;
+}
+
+.name {
+    line-height: 25px;
+
+}
+
+.course-card {
+    background: white;
+    color: black;
+    width: 350px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.course-card img {
+    width: 100%;
+    height: auto;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #6a6f73;
+    margin-left: 10px;
+}
+
+.discount {
+    color: #16a34a;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn-buy {
+    width: 100%;
+    padding: 12px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    font-weight: bold;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.includes-list {
+    list-style: none;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.includes-list li {
+    margin-bottom: 10px;
+    color: #4b5563;
+}
+@media (max-width: 768px) {
+    .course-card {
+        position: static;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .hero-section {
+        padding-bottom: 20px;
+    }
+}
